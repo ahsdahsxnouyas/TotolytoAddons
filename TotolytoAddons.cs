@@ -11,7 +11,7 @@ public class TotolytoAddons : LotusAddon
 {
     public override void Initialize()
     {
-        List<CustomRole> allRoles = new() { new HatsuneMiku(), new Totolyto() };
+        List<CustomRole> allRoles = new() { new HatsuneMiku(), new Totolyto(), new Yuri() };
         ExportCustomRoles(allRoles, typeof(NormalStandardGameMode));
     }
 

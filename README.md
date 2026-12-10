@@ -17,6 +17,13 @@ Ela canta.
 - Nas reuniões ele fala alguma besteira no chat.
 - **Vitória:** se for expulso na votação, ele ganha sozinho (opcional).
 
+### 📚 Yuri (Impostor)
+Ele não mata: ele bota as pessoas de **recuperação**.
+- **Botão de matar:** em vez de matar, bota o alvo de recuperação. Aparece "📚 RECUPERAÇÃO" no nome dele (pro Yuri e pra vítima, ou pra todo mundo, se configurado).
+- Quem está de recuperação passa a próxima reunião **estudando e não pode votar**.
+- Se a pessoa pegar recuperação muitas vezes (padrão: 3), ela **reprova** e morre.
+- Proteções (Medic, Miku cantando etc.) bloqueiam a recuperação.
+
 ## Como compilar
 1. Abra o `TotolytoAddons.csproj` e troque `AmongUsDirectory` pelo caminho da sua pasta do Among Us com o Lotus instalado.
 2. Rode `dotnet build`.
