@@ -37,6 +37,22 @@ Ao invés de matar, ele cobra **imposto**. (No código a classe se chama `Cobrad
 - **Faca:** com R$ suficiente (padrão: 3), o próximo kill é de verdade e gasta o dinheiro. Se colocar 0, ele nunca mata.
 - Proteções (Medic, Miku cantando etc.) bloqueiam a cobrança.
 
+## Subroles (modificadores)
+Aparecem por cima da role principal, no modo normal.
+
+- **🫏 Burro `?`:** qualquer role pode ser burra. Tem uma chance (padrão 30%) do voto ir pra outra pessoa aleatória.
+- **🎤 Fã da Miku `♪`:** enquanto está perto de uma Hatsune Miku viva, não pode ser morto. Não é dada pra própria Miku.
+- **🤑 Caloteiro `$`:** não paga imposto. A cobrança do IMPOSTOr falha nele, mas se o IMPOSTOr já comprou a faca, aí morre igual.
+
+## Modo de jogo: Receita Federal 💸
+Um gamemode separado (escolha "Receita Federal" no menu de modos do Lotus).
+
+- **Fiscais:** usam o botão de kill pra **cobrar imposto** dos contribuintes. Cada cobrança tira R$ do contribuinte e vai pro fiscal.
+- **Contribuintes:** começam com dinheiro (padrão R$5) e ganham **R$ fazendo tasks**. Quem fica com **R$0 vai à falência e morre**.
+- **Vitória dos fiscais:** todos os contribuintes faliram.
+- **Vitória dos contribuintes:** expulsar todos os fiscais na votação **ou** todo mundo vivo terminar as tasks.
+- Opções: número de fiscais, dinheiro inicial, valor do imposto, R$ por task, cooldown da cobrança e se fiscais usam vent.
+
 ## Como compilar
 1. Abra o `TotolytoAddons.csproj` e troque `AmongUsDirectory` pelo caminho da sua pasta do Among Us com o Lotus instalado.
 2. Rode `dotnet build`.
