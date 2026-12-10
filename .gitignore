@@ -1,0 +1,8 @@
+bin/
+obj/
+bin/
+/.vs/
+FodyWeavers.xml
+FodyWeavers.xsd
+.idea/
+TotolytoAddons.sln.DotSettings.user
