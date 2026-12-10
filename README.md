@@ -24,6 +24,12 @@ Ele não mata: ele bota as pessoas de **recuperação**.
 - Se a pessoa pegar recuperação muitas vezes (padrão: 3), ela **reprova** e morre.
 - Proteções (Medic, Miku cantando etc.) bloqueiam a recuperação.
 
+### 🔪 Larper (Tripulante)
+Tem botão de kill... mas só faz a animação. Não mata ninguém. Super inútil kkk.
+- **Botão de kill:** faz a animação (o alvo toma escudo), reseta o cooldown e não acontece nada.
+- Ele recebe "Você \"matou\" X! ...só que não." e o alvo pode receber um aviso de que foi só larp (configurável).
+- Fora isso é tripulante normal: faz tasks, vota e ganha com a crew.
+
 ## Como compilar
 1. Abra o `TotolytoAddons.csproj` e troque `AmongUsDirectory` pelo caminho da sua pasta do Among Us com o Lotus instalado.
 2. Rode `dotnet build`.
