@@ -30,6 +30,13 @@ Tem botão de kill... mas só faz a animação. Não mata ninguém. Super inúti
 - Ele recebe "Você \"matou\" X! ...só que não." e o alvo pode receber um aviso de que foi só larp (configurável).
 - Fora isso é tripulante normal: faz tasks, vota e ganha com a crew.
 
+### 💸 IMPOSTOr (Impostor)
+Ao invés de matar, ele cobra **imposto**. (No código a classe se chama `Cobrador`, pra não confundir com a classe `Impostor` do Lotus.)
+- **Botão de kill:** cobra imposto do alvo (só a animação, ninguém morre) e ganha R$1. Só dá pra taxar cada pessoa uma vez por rodada.
+- **Imposto de voto:** na reunião seguinte, quem pagou imposto perde o voto e o IMPOSTOr ganha +1 voto por cada um (configurável).
+- **Faca:** com R$ suficiente (padrão: 3), o próximo kill é de verdade e gasta o dinheiro. Se colocar 0, ele nunca mata.
+- Proteções (Medic, Miku cantando etc.) bloqueiam a cobrança.
+
 ## Como compilar
 1. Abra o `TotolytoAddons.csproj` e troque `AmongUsDirectory` pelo caminho da sua pasta do Among Us com o Lotus instalado.
 2. Rode `dotnet build`.
